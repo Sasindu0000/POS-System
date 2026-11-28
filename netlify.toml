@@ -1,5 +1,5 @@
 [build]
-  base = "partydecor-pos"
+  # Project files live at the repository root, so no base directory is needed.
   publish = "frontend"
 
 # Keep the existing /assets/... URLs working when frontend files are published
