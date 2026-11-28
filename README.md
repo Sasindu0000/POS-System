@@ -465,9 +465,9 @@ Netlify serves the static frontend only. It does **not** run this Python FastAPI
 
 ### 5.1 Netlify
 
-This repository contains the project under `partydecor-pos/`. In Netlify choose **Add new project → Import an existing project → GitHub**, select the repository, and use:
+The project lives at the repository root. In Netlify choose **Add new project → Import an existing project → GitHub**, select the repository, and use:
 
-- Base directory: `partydecor-pos`
+- Base directory: leave blank (repository root)
 - Build command: leave blank
 - Publish directory: `frontend`
 
