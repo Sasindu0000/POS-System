@@ -475,7 +475,7 @@ The root `netlify.toml` contains these settings and rewrites `/assets/*` to the 
 
 ### 5.2 Deploy the API
 
-Deploy the `partydecor-pos` folder as a Docker web service on a Python/Docker-capable host. The included `render.yaml` is a starter blueprint. Provision a managed PostgreSQL database and set these backend environment variables:
+Deploy the repository root as a Docker web service on a Python/Docker-capable host. The included `render.yaml` is a starter blueprint. Provision a managed PostgreSQL database and set these backend environment variables:
 
 - `APP_ENV=production`
 - `APP_SECRET`: generate a unique secret with at least 32 characters
@@ -487,7 +487,7 @@ Do not use SQLite for production because local container files are not durable a
 
 ### 5.3 Connect Netlify frontend to the API
 
-After the backend is deployed and `/api/health` returns `{"status":"ok"...}`, edit `partydecor-pos/frontend/app-config.js` in GitHub and set:
+After the backend is deployed and `/api/health` returns `{"status":"ok"...}`, edit `frontend/app-config.js` in GitHub and set:
 
 ```js
 window.PARTYDECOR_API_BASE = "https://YOUR-BACKEND-HOST";
