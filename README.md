@@ -354,7 +354,7 @@ Do not treat a successful local test as a complete security/compliance audit. Be
 ## 9. Project structure
 
 ```text
-partydecor-pos/
+POS-System/   (repository root)
 ├── backend/
 │   ├── app/
 │   │   ├── __init__.py
